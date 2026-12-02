@@ -2,6 +2,14 @@
 
 A self-hosted shared clipboard: paste text, an image or files, get a link and a QR code, open it on another device. Expiration, password protection and burn-after-reading included. Everything is encrypted at rest (AES-256-GCM), with no database: just drop the files on any PHP host.
 
+## Screenshots
+
+| New share | Share page with link and QR code |
+|---|---|
+| ![New share](docs/screenshots/nouveau-partage.png) | ![Text share with QR code](docs/screenshots/partage-texte.png) |
+| **Share list** | **Password-protected share** |
+| ![Share list](docs/screenshots/historique.png) | ![Password gate](docs/screenshots/mot-de-passe.png) |
+
 ## Why on Tailscale + Proxmox (or any home server)
 
 - **Private by default**: behind [Tailscale](https://tailscale.com), the app is only reachable from your own devices (phone, laptop, work PC). There are no open ports, nothing exposed to the internet, and no account to create.
